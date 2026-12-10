@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Blog de Eventos - Leo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="pagina-principal">
+
+    <input type="checkbox" id="check-octubre" class="interruptor" onchange="irAlMes(this, 'octubre')">
+    <input type="checkbox" id="check-noviembre" class="interruptor" onchange="irAlMes(this, 'noviembre')">
+    <input type="checkbox" id="check-diciembre" class="interruptor" onchange="irAlMes(this, 'diciembre')">
+    <input type="checkbox" id="check-enero" class="interruptor" onchange="irAlMes(this, 'enero')">
+
+    <div class="cabecera">
+        <img src="999.jpg" alt="Imagen de eventos" class="banner">
+        <div class="cuadrado-nombre">Aller Nagy Leo</div>
+    </div>
+
+    <h1>Bienvenido a mi blog sobre la cultura de Hungría</h1>
+    <p class="intro">
+        Hola a todos. En este blog quiero acercaros un poco más a Hungría, mi país natal, un lugar en el corazón de Europa famoso por su historia, sus balnearios termales, su música tradicional y su increíble gastronomía. Cada mes iré compartiendo fiestas, tradiciones y eventos culturales típicos húngaros con datos curiosos para que podáis conocer mejor mis raíces.
+    </p>
+
+    <!-- AHORA ESTE MENÚ ESTÁ FUERA DE .contenedor PARA QUE TE SIGA POR TODA LA PÁGINA -->
+    <div id="menu-meses" class="cuadrado">
+        <h3>Mis Eventos</h3>
+        <h4>2026</h4>
+        <ul>
+            <li><label for="check-octubre" class="boton-mes">octubre</label></li>
+            <li><label for="check-noviembre" class="boton-mes">noviembre</label></li>
+            <li><label for="check-diciembre" class="boton-mes">diciembre</label></li>
+        </ul>
+        <h4>2027</h4>
+        <ul>
+            <li><label for="check-enero" class="boton-mes">enero</label></li>
+        </ul>
+    </div>
+
+    <div class="contenedor">
+        <div class="cuadrado">
+            <h3>Foto destacada</h3>
+            <img src="777.jpg" alt="Foto evento">
+        </div>
+
+        <div class="cuadrado">
+            <h3>Sobre mí</h3>
+            <p>Me llamo Leo (Aller Nagy Leo), tengo 19 años y soy húngaro. Me siento muy orgulloso de mi cultura y tradiciones, y he creado esta página para clase de informática para enseñaros las celebraciones más famosas de mi país.</p>
+        </div>
+    </div>
+
+    <div id="octubre" class="caja-evento">
+        <h2>Octubre 2026 - Fiesta Nacional del 23 de Octubre y Festival del Pálinka y la Salchicha (Budapest)</h2>
+        <div class="fila-evento">
+            <img src="666.jpg" alt="Cultura en Budapest">
+            <div class="texto-evento">
+                <p><strong>Fecha:</strong> Octubre de 2026</p>
+                <p><strong>Lugar:</strong> Budapest y todo Hungría</p>
+                <p>Octubre es un mes muy importante en Hungría. El 23 de octubre celebramos nuestra Fiesta Nacional en recuerdo de la Revolución de 1956, con actos culturales y entrada gratuita al Parlamento de Budapest. Además, en otoño se celebra el famoso Festival del Pálinka y la Salchicha en el Castillo de Buda. <strong>Dato curioso:</strong> El <em>Pálinka</em> es nuestro aguardiente tradicional de frutas protegido por ley; en Hungría existe el dicho de que en pequeñas cantidades es medicina y en grandes es remedio, ¡y la salchicha húngara lleva tanto pimentón (paprika) que es el ingrediente nacional por excelencia!</p>
+                <label for="check-octubre" class="btn-cerrar">Cerrar</label>
+                <a href="#menu-meses" class="btn-cerrar">↑ Volver arriba</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="noviembre" class="caja-evento">
+        <h2>Noviembre 2026 - Día de San Martín (Márton-nap)</h2>
+        <div class="fila-evento">
+            <img src="888.jpg" alt="Márton-nap en Hungría">
+            <div class="texto-evento">
+                <p><strong>Fecha:</strong> 11 de noviembre de 2026</p>
+                <p><strong>Lugar:</strong> Toda Hungría (especialmente Pannonhalma y Budapest)</p>
+                <p>El 11 de noviembre celebramos el <em>Márton-nap</em> (Día de San Martín), una de las tradiciones gastronómicas y culturales más queridas del otoño húngaro. Es el último gran festín antes del ayuno de Adviento, donde se prueba el vino nuevo del año y se cena carne de oca asada. <strong>Dato curioso:</strong> Según la leyenda, San Martín no quería ser nombrado obispo y se escondió en un corral de ocas, pero los graznidos de las aves lo delataron. Por eso, en Hungría tenemos un refrán muy famoso que dice: <em>"Quien no come oca el día de San Martín, pasará hambre todo el año"</em>.</p>
+                <label for="check-noviembre" class="btn-cerrar">Cerrar</label>
+                <a href="#menu-meses" class="btn-cerrar">↑ Volver arriba</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="diciembre" class="caja-evento">
+      <h2>Diciembre 2026 - Día de San Nicolás (Mikulás) y Mercados de Adviento</h2>
+      <div class="fila-evento">
+        <img src="123.jpg" alt="Mikulás y Mercado de Navidad en Budapest">
+        <div class="texto-evento">
+          <p><strong>Fecha:</strong> 6 de diciembre y todo el mes de Adviento de 2026</p>
+          <p><strong>Lugar:</strong> Toda Hungría (Plaza Vörösmarty y Basílica de San Esteban en Budapest)</p>
+          <p>Diciembre en Hungría empieza con una de las tradiciones más mágicas para los niños: la llegada de <em>Mikulás</em> (San Nicolás) el 6 de diciembre, quien deja dulces y mandarinas en las botas limpias puestas en las ventanas. Además, las plazas de Budapest se llenan de mercados navideños famosos en toda Europa, donde el aire huele a vino caliente especiado (<em>forralt bor</em>) y pastel de chimenea (<em>kürtőskalács</em>). <strong>Dato curioso:</strong> Si un niño se ha portado mal durante el año, en lugar de chocolate recibe en su bota un <em>virgács</em>, un manojo de ramitas pintadas de dorado que le deja <em>Krampusz</em>, el ayudante travieso de Mikulás.</p>
+          <label for="check-diciembre" class="btn-cerrar">Cerrar</label>
+          <a href="#menu-meses" class="btn-cerrar">↑ Volver arriba</a>
+        </div>
+      </div>
+    </div>
+    <div id="enero" class="caja-evento">
+        <h2>Enero 2027</h2>
+        <div class="fila-evento">
+            <div class="texto-evento">
+                <p>Próximamente...</p>
+                <label for="check-enero" class="btn-cerrar">Cerrar</label>
+                <a href="#menu-meses" class="btn-cerrar">↑ Volver arriba</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Mi Blog de Eventos - Creado por <strong>Aller Nagy Leo</strong></p>
+    <p>Proyecto para clase de Informática, imagenes de google</p>
+</footer>
+
+<script>
+    function irAlMes(checkbox, idMes) {
+        if (checkbox.checked) {
+            document.getElementById(idMes).scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+<canvas id="nieve-canvas"></canvas>
+
+<style>
+  #nieve-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+  }
+</style>
+
+<script>
+  const canvas = document.getElementById('nieve-canvas');
+  const ctx = canvas.getContext('2d');
+
+  let ancho = canvas.width = window.innerWidth;
+  let alto = canvas.height = window.innerHeight;
+
+  window.addEventListener('resize', () => {
+    ancho = canvas.width = window.innerWidth;
+    alto = canvas.height = window.innerHeight;
+  });
+
+  const cantidadCopos = 100;
+  const copos = [];
+
+  for (let i = 0; i < cantidadCopos; i++) {
+    copos.push({
+      x: Math.random() * ancho,
+      y: Math.random() * alto,
+      radio: Math.random() * 3 + 1,
+      velocidad: Math.random() * 1 + 0.5,
+      viento: Math.random() * 0.5 - 0.25
+    });
+  }
+
+  function animarNieve() {
+    ctx.clearRect(0, 0, ancho, alto);
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+    ctx.beginPath();
+
+    for (let i = 0; i < cantidadCopos; i++) {
+      const c = copos[i];
+      ctx.moveTo(c.x, c.y);
+      ctx.arc(c.x, c.y, c.radio, 0, Math.PI * 2);
+
+      c.y += c.velocidad;
+      c.x += c.viento;
+
+      if (c.y > alto) {
+        c.y = -5;
+        c.x = Math.random() * ancho;
+      }
+      if (c.x > ancho) c.x = 0;
+      if (c.x < 0) c.x = ancho;
+    }
+
+    ctx.fill();
+    requestAnimationFrame(animarNieve);
+  }
+
+  animarNieve();
+</script>
+
+<!-- Visor de imagen ampliada (Lightbox) -->
+<div id="visor-imagen" onclick="cerrarImagen()">
+    <span class="cerrar-visor">&times;</span>
+    <img id="imagen-ampliada" src="" alt="Imagen ampliada">
+</div>
+
+<style>
+  /* Cambia el cursor a lupa en las fotos del blog (excluye el banner si quieres) */
+  .cuadrado img, .fila-evento img {
+    cursor: zoom-in;
+    transition: transform 0.2s ease;
+  }
+
+  .cuadrado img:hover, .fila-evento img:hover {
+    transform: scale(1.03);
+  }
+
+  /* Fondo oscuro a pantalla completa */
+  #visor-imagen {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    z-index: 10000; /* Por encima de la nieve (9999) */
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+  }
+
+  /* Imagen centrada y grande */
+  #imagen-ampliada {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+  }
+
+  /* Botón X arriba a la derecha */
+  .cerrar-visor {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+</style>
+
+<script>
+  const visor = document.getElementById('visor-imagen');
+  const imgAmpliada = document.getElementById('imagen-ampliada');
+
+  // Detecta automáticamente todas las imágenes dentro de .cuadrado y .fila-evento
+  document.querySelectorAll('.cuadrado img, .fila-evento img').forEach(img => {
+    img.addEventListener('click', () => {
+      imgAmpliada.src = img.src;
+      visor.style.display = 'flex';
+    });
+  });
+
+  function cerrarImagen() {
+    visor.style.display = 'none';
+  }
+</script>
+
+
+</body>
+</html>
+

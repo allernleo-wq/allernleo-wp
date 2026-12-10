@@ -1,0 +1,238 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #f0f4f8;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+.pagina-principal {
+    width: 85%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.banner {
+    width: 68%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.cuadrado-nombre {
+    width: 250px;
+    height: 170px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    color: white;
+    animation: cambiarColor 4s infinite;
+}
+
+@keyframes cambiarColor {
+    0%, 100% { background-color: #0369a1; }
+    33% { background-color: #0d9488; }
+    66% { background-color: #4f46e5; }
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    color: white;
+    margin-top: 30px;
+}
+
+.intro {
+    background-color: white;
+    padding: 20px 25px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 17px;
+}
+
+/* Dejamos un espacio a la derecha (width: 80%) para que el menú fijo no tape nada */
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 30px;
+    width: 80%;
+}
+
+.cuadrado {
+    width: 48.5%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.cuadrado h3 {
+    margin-top: 0;
+    color: #0284c7;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+.cuadrado h4 {
+    margin: 15px 0 8px 0;
+    color: #334155;
+}
+
+.cuadrado img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.boton-mes {
+    display: block;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-mes:hover {
+    background-color: #0284c7;
+    color: white;
+}
+
+/* MENÚ FIJO A LA DERECHA QUE TE SIGUE POR TODA LA PÁGINA */
+#menu-meses {
+    position: sticky;
+    top: 20px;
+    float: right;
+    width: 18%;
+    margin-top: 30px;
+    padding: 12px;
+    z-index: 100;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#menu-meses h3 {
+    font-size: 15px;
+    padding-bottom: 6px;
+}
+
+#menu-meses h4 {
+    font-size: 13px;
+    margin: 10px 0 5px 0;
+}
+
+#menu-meses li {
+    margin-bottom: 6px;
+}
+
+#menu-meses .boton-mes {
+    padding: 6px 10px;
+    font-size: 13px;
+    border-radius: 7px;
+}
+
+/* Lógica para abrir eventos sin JavaScript */
+.interruptor {
+    display: none;
+}
+
+/* También les damos width: 80% a los eventos para que no queden debajo del menú fijo */
+.caja-evento {
+    display: none;
+    background-color: white;
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 20px;
+    width: 80%;
+    box-sizing: border-box;
+}
+
+#check-octubre:checked ~ #octubre,
+#check-noviembre:checked ~ #noviembre,
+#check-diciembre:checked ~ #diciembre,
+#check-enero:checked ~ #enero {
+    display: block;
+}
+
+.caja-evento h2 {
+    color: #0284c7;
+    margin-top: 0;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+.fila-evento {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.fila-evento img {
+    width: 45%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.texto-evento {
+    width: 55%;
+    line-height: 1.5;
+}
+
+.btn-cerrar {
+    display: inline-block;
+    background-color: #1e293b;
+    color: white;
+    margin-top: 15px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-cerrar:hover {
+    background-color: #0284c7;
+}
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 4px 0;
+}
